@@ -1,4 +1,4 @@
-# Welcome to the BTCjam-OAuth2-PHP wiki!
+# The BTCjam-OAuth2-PHP Wiki
 
 
 If you have any problems, please send me a message.
